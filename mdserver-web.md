@@ -1,1 +1,1 @@
-Welcome to the mdserver-web wiki!
+本软件模仿www.bt.cn软件,并使用其后台模版开发。其是优秀的服务器管理软件，值得使用。
