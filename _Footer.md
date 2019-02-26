@@ -1,1 +1,1 @@
-[主页](https://github.com/midoks/mdserver-web/wiki)/
+[主页](https://github.com/midoks/mdserver-web/wiki)/[说明](https://github.com/midoks/mdserver-web/wiki/%E8%BD%AF%E4%BB%B6%E8%AF%B4%E6%98%8E)/[插件](https://github.com/midoks/mdserver-web/wiki/%E6%8F%92%E4%BB%B6%E7%AE%A1%E7%90%86%E6%96%B9%E5%BC%8F)
