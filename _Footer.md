@@ -1,0 +1,1 @@
+[主页](https://github.com/midoks/mdserver-web/wiki)/
