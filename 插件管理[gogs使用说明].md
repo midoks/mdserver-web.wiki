@@ -1,4 +1,15 @@
 # gogs使用说明
+```
+安装后，启动时默认时连接mysql
+[database]
+DB_TYPE  = mysql
+HOST     = 127.0.0.1:3306
+NAME     = gogs
+USER     = gogs
+PASSWD   = gogs
+配置不正确会报错。
+第一次启动才可以修改配置文件。
+```
 
 ### FQ
 # 启动gogs后,如果要使用hook脚本同步代码，需要开启ssh端口。
