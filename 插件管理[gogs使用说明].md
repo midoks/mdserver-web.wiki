@@ -39,5 +39,5 @@ Enter a file in which to save the key (/Users/you/.ssh/id_rsa): [Press enter]
 * 将新生成的SSH Key添加到Gogs中： 复制/Users/you/.ssh/id_rsa.pub中的内容，添加到Gogs的SSH密钥中
 这样一来，SSH远程登录服务器用的是原来的SSH Key，操作Gogs项目时用的是新生成的SSH Key。
 
-加入到你的gogs账户中ssh密钥管理中。
+id_rsa.pub内容，加入到你的gogs账户中ssh密钥管理中。
 ```
