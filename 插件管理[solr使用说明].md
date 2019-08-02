@@ -5,7 +5,6 @@ Solr是一个独立的企业级搜索应用服务器，它对外提供类似于W
 - https://lucene.apache.org/solr/
 - http://dev.mysql.com/downloads/connector/j
 - https://wiki.apache.org/solr/DataImportHandler
-- https://github.com/mbonaci/solr-data-import-scheduler[scheduler组件]
 
 ## 使用插件说明
 ```
