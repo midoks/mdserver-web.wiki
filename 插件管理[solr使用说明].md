@@ -34,7 +34,7 @@ CREATE TABLE `test1` (
 
 - 添加库
 ```
-<lib dir="${solr.install.dir:../../../..}/dist/" regex="mysql-connector-java-mysql-connector-java-5.1.48.jar" />
+<lib dir="${solr.install.dir:../../../..}/dist/" regex="mysql-connector-java-5.1.48.jar" />
 <lib dir="${solr.install.dir:../../../..}/dist/" regex="solr-dataimporthandler-.*\.jar" />
 ```
 
