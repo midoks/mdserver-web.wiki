@@ -74,7 +74,7 @@ CREATE TABLE `test1` (
 
 - managed-schema
 ```
-solr6.0后默认managed-schema,可在后台编辑添加
+默认的managed-schema,可在后台编辑添加
 ```
 
 - 创建(core.properties)文件
