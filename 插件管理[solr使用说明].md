@@ -109,7 +109,7 @@ SOLR_TIMEZONE="UTC+8"
 ```
  
 
-# 从solr配置,修改配置文件
+- 从solr配置,修改配置文件
 ```
 <requestHandler name="/replication" class="solr.ReplicationHandler" >
  <lst name="slave">
@@ -142,7 +142,7 @@ compression:external or internal 使用SOLR自己的压缩算法或应用容器�
 </requestHandler>
 ```
 
-# 用户权限配置(简单BasicAuth)
+- 用户权限配置(简单BasicAuth)
 - http://wiki.eclipse.org/Jetty/Tutorial/Realms
 
 - 生成密码
@@ -185,10 +185,6 @@ CRYPT:adpexzg3FUZAk
       <realm-name>Solr</realm-name>  
   </login-config>  
 ```
-
-
-# 常用操作
-
 - 清空数据
 ```
 在solr客户端，访问你的索引库（我认为最方便的方法）
