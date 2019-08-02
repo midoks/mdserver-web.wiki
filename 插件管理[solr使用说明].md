@@ -7,19 +7,21 @@ Solr是一个独立的企业级搜索应用服务器，它对外提供类似于W
 - https://wiki.apache.org/solr/DataImportHandler
 - https://github.com/mbonaci/solr-data-import-scheduler[scheduler组件]
 
-
 ## 使用插件说明
 ```
 安装后台，当前版本是8.2.0。同时也在dist文件下载了mysql驱动如下:
 * mysql-connector-java-5.1.48.jar
 * mysql-connector-java-8.0.17.jar
+
+
+管理collection
+添加collection,命令等同: ./solr create - c xxx
+删除collection,命令等同: ./solr delete - c xxx
 ```
-
-
 
 ## 使用事例
 
-- MySQL数据为例
+- 创建表
 ```
 CREATE TABLE `test1` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
@@ -33,7 +35,7 @@ CREATE TABLE `test1` (
 
 - 添加库
 ```
-<lib dir="${solr.install.dir:../../../..}/dist/" regex="mysql-connector-java-5.1.40-bin.jar" />
+<lib dir="${solr.install.dir:../../../..}/dist/" regex="mysql-connector-java-mysql-connector-java-5.1.48.jar" />
 <lib dir="${solr.install.dir:../../../..}/dist/" regex="solr-dataimporthandler-.*\.jar" />
 ```
 
@@ -65,9 +67,7 @@ CREATE TABLE `test1` (
         query="select * from test1"
         deltaImportQuery="select * from test1 where id='${dih.delta.id}'"
         deltaQuery="select id from test1 where FROM_UNIXTIME(`time`,'%Y-%m-%d %H:%i:%s')>'${dih.last_index_time}'"
-        deletedPkQuery="select id from test1 where FROM_UNIXTIME(`time`,'%Y-%m-%d %H:%i:%s')>'${dih.last_index_time}'"
-
-        	>
+        deletedPkQuery="select id from test1 where FROM_UNIXTIME(`time`,'%Y-%m-%d %H:%i:%s')>'${dih.last_index_time}'">
             <field column="id" name="id" />
             <field column="name" name="name" />
             <field column="value" name="value" />
@@ -95,8 +95,6 @@ SOLR_TIMEZONE="UTC+8"
 
 - solr集群搭建([查看文档](wiki_solr_cloud.md))
 - solr分词([查看文档](wiki_solr_participle.md))
-
-
 
 
 # 主solr配置，修改配置文件
