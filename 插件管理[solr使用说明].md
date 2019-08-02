@@ -97,7 +97,7 @@ SOLR_TIMEZONE="UTC+8"
 - solr分词([查看文档](wiki_solr_participle.md))
 
 
-# 主solr配置，修改配置文件
+- 主solr配置，修改配置文件
 ```
 <requestHandler name="/replication" class="solr.ReplicationHandler" >
   <lst name="master">
