@@ -38,8 +38,7 @@ CREATE TABLE `test1` (
 <lib dir="${solr.install.dir:../../../..}/dist/" regex="solr-dataimporthandler-.*\.jar" />
 ```
 
-- 复制solrconfig.xml文件(server/solr/configsets/basic_configs/conf)
-
+- 找到requestHandler标签,添加如下
 ```
 <requestHandler name="/dataimport" class="solr.DataImportHandler">  
      <lst name="defaults">  
@@ -47,9 +46,7 @@ CREATE TABLE `test1` (
      </lst>  
 </requestHandler>
 ```
-- 创建(db-data-config.xml)文件
-
-做好带有时间字段
+- 创建(db-data-config.xml)文件【做好带有时间字段】
 ```
 <dataConfig>
     <dataSource driver="com.mysql.jdbc.Driver" url="jdbc:mysql://127.0.0.1:3306/test" user="root" password="root"/>
