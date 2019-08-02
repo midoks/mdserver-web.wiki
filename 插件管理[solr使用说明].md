@@ -2,15 +2,22 @@
 Solr是一个独立的企业级搜索应用服务器，它对外提供类似于Web-service的API接口。用户可以通过http请求，向搜索引擎服务器提交一定格式的XML文件，生成索引；也可以通过Http Get操作提出查找请求，并得到XML(及其他格式)的返回结果。
 
 # 相关文档
-- http://mirror.bit.edu.cn/apache/lucene/solr/8.2.0/solr-8.2.0.tgz
-- http://dev.mysql.com/downloads/connector/j/
-```
-mysql-connector-java-5.1.41-bin.jar 
-```
+- https://lucene.apache.org/solr/
+- http://dev.mysql.com/downloads/connector/j
 - https://wiki.apache.org/solr/DataImportHandler
 - https://github.com/mbonaci/solr-data-import-scheduler[scheduler组件]
 
-## 使用solr
+
+## 使用插件说明
+```
+安装后台，当前版本是8.2.0。同时也在dist文件下载了mysql驱动如下:
+* mysql-connector-java-5.1.48.jar
+* mysql-connector-java-8.0.17.jar
+```
+
+
+
+## 使用事例
 
 - MySQL数据为例
 ```
