@@ -195,3 +195,10 @@ documents 输入下面语句
 ```
 curl -u admin:admin "http://127.0.0.1:8983/solr/xxx/dataimport?command=delta-import&wt=json&clean=false&commit=true"
 ```
+
+## FAQ
+- 随机数不够用
+ * watch cat /proc/sys/kernel/random/entropy_avail
+ * yum install rng-tools
+ * systemctl enable rngd.service
+ * systemctl start rngd.service
