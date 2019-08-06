@@ -197,7 +197,9 @@ curl -u admin:admin "http://127.0.0.1:8983/solr/xxx/dataimport?command=delta-imp
 
 ## FAQ
 - 随机数不够用
+```
  * watch cat /proc/sys/kernel/random/entropy_avail
  * yum install rng-tools
  * systemctl enable rngd.service
  * systemctl start rngd.service
+```
