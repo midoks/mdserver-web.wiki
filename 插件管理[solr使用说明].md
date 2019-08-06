@@ -77,10 +77,6 @@ CREATE TABLE `test1` (
 默认的managed-schema,可在后台编辑添加
 ```
 
-- 创建(core.properties)文件
-```
-echo name=mysql_test > core.properties
-```
 
 - 查看dataimport.properties参数说明[scheduler组件解决方法](http://blog.csdn.net/yxue1118/article/details/51800145)|[查看](dataimport.properties.md)
 
