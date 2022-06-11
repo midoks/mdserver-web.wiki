@@ -5,3 +5,8 @@
 ~~~
 cd /www/server/mdserver-web && python /www/server/mdserver-web/plugins/swap/index.py status 1.0
 ~~~
+
+### DEBUG[PHP]
+```
+cd /www/server/mdserver-web/plugins/php && sh -x /www/server/mdserver-web/plugins/php/versions/56/install.sh install
+```
