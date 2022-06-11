@@ -10,3 +10,7 @@ cd /www/server/mdserver-web && python /www/server/mdserver-web/plugins/swap/inde
 ```
 cd /www/server/mdserver-web/plugins/php && sh -x /www/server/mdserver-web/plugins/php/versions/56/install.sh install
 ```
+
+```
+cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/php/index.py install_lib 53 {"name":"intl","version":"53","type":"1"}
+```
