@@ -1,7 +1,7 @@
 欢迎使用mdserver-web软件,请查看说明,如果你有更好的想法，请提issue。
 
 
-# debian10安装FAQ
+# Debian10安装FAQ
 ```
 sudo sed -i 's/deb.debian.org/mirrors.ustc.edu.cn/g' /etc/apt/sources.list
 apt update -y
