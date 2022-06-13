@@ -10,7 +10,9 @@ apt install curl -y
 
 #### 手动执行插件
 ~~~
-cd /www/server/mdserver-web && python /www/server/mdserver-web/plugins/swap/index.py status 1.0
+cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/swap/index.py status 1.0
+
+cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/varnish/index.py run_info
 ~~~
 
 #### DEBUG[PHP]
