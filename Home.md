@@ -5,6 +5,7 @@
 ```
 sudo sed -i 's/deb.debian.org/mirrors.ustc.edu.cn/g' /etc/apt/sources.list
 apt update -y
+apt install curl -y
 ```
 
 #### 手动执行插件
