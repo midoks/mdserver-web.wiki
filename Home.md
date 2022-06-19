@@ -12,8 +12,11 @@ apt install curl -y
 ~~~
 cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/swap/index.py status 1.0
 
-cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/varnish/index.py run_info
 ~~~
+
+```
+cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/varnish/index.py run_info
+```
 
 ```
 cd /www/server/mdserver-web/plugins/php && /bin/bash install.sh install 74
