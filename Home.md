@@ -8,7 +8,7 @@ apt update -y
 apt install curl -y
 ```
 
-### 换源
+### 国内换源
 ```
 bash <(curl -sSL https://gitee.com/SuperManito/LinuxMirrors/raw/main/ChangeMirrors.sh)
 ```
