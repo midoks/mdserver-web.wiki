@@ -20,6 +20,12 @@ bash <(curl -sSL https://gitee.com/SuperManito/LinuxMirrors/raw/main/ChangeMirro
 2.验证码错误和密码错误，再超过4次之后，就会关闭，需要管理员删除特定文件，才能继续登录。 
 ```
 
+### debian 32位
+```
+apt install rustc
+pip install bcrypt==3.1.3
+```
+
 #### 手动执行插件
 ~~~
 cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/swap/index.py status 1.0
