@@ -22,8 +22,11 @@ bash <(curl -sSL https://gitee.com/SuperManito/LinuxMirrors/raw/main/ChangeMirro
 
 ### debian 32位
 ```
-curl https://sh.rustup.rs -sSf | sh 或
+//安装rust
+curl https://sh.rustup.rs -sSf | sh 
+或
 apt install rustc
+
 pip install bcrypt==3.1.3
 ```
 
