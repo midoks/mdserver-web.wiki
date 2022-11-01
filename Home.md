@@ -13,6 +13,13 @@ apt install curl -y
 bash <(curl -sSL https://gitee.com/SuperManito/LinuxMirrors/raw/main/ChangeMirrors.sh)
 ```
 
+### 登录操作
+
+```
+1.正确登录之后，修改密码，不会在【mw default】显示。
+2.验证码错误和密码错误，再超过4次之后，就会关闭，需要管理员删除特定文件，才能继续登录。 
+```
+
 #### 手动执行插件
 ~~~
 cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/swap/index.py status 1.0
