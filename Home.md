@@ -20,7 +20,7 @@ bash <(curl -sSL https://gitee.com/SuperManito/LinuxMirrors/raw/main/ChangeMirro
 2.验证码错误和密码错误，再超过4次之后，就会关闭，需要管理员删除特定文件，才能继续登录。 
 ```
 
-### Debian 32位 FAQ
+### Debian 32位安装FAQ
 ```
 //安装rust
 curl https://sh.rustup.rs -sSf | sh 
