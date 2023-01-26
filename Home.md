@@ -28,8 +28,17 @@ iface eth0 inet static
 
 - 删除其中配置，重启即可正常使用了。
 ```
-dns-nameservers 8.8.8.8
-dns-search local
+# network-config
+auto lo
+iface lo inet loopback
+
+auto eth0
+iface eth0 inet static
+    address 10.0.11.2
+    netmask 255.255.255.0
+    gateway 10.0.11.1
+    dns-nameservers 8.8.8.8
+    dns-search local
 ```
 
 
