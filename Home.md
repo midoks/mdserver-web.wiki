@@ -26,7 +26,7 @@ iface eth0 inet static
     gateway 10.0.11.1
 ```
 
-- 删除其中配置，重启即可正常使用了。
+- 修改配置为如下，重启即可正常使用了。
 ```
 # network-config
 auto lo
