@@ -82,6 +82,10 @@ cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/varnish/
 cd /www/server/mdserver-web/plugins/php && /bin/bash install.sh install 74
 ```
 
+```
+cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/mysql/index.py fix_db_access
+```
+
 #### DEBUG[PHP]
 ```
 cd /www/server/mdserver-web/plugins/php && sh -x /www/server/mdserver-web/plugins/php/versions/56/install.sh install
