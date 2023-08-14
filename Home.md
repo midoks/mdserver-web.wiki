@@ -87,6 +87,10 @@ cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/mysql/in
 cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/mysql-apt/index.py fix_db_access
 ```
 
+```
+cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/mysql/index.py do_full_sync {"db":"ALL","sign":"","begin":0} 
+```
+
 #### DEBUG[PHP]
 ```
 cd /www/server/mdserver-web/plugins/php && sh -x /www/server/mdserver-web/plugins/php/versions/56/install.sh install
