@@ -68,6 +68,12 @@ pip install psutil
 cd /www/server/mdserver-web && source bin/activate && pip install psutil
 ```
 
+#### 进入虚拟环境
+
+```
+cd /www/server/mdserver-web && source bin/activate
+```
+
 #### 手动执行插件
 ~~~
 cd /www/server/mdserver-web && python3 /www/server/mdserver-web/plugins/swap/index.py status 1.0
